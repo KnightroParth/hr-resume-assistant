@@ -68,8 +68,7 @@ This is a small, synthetic smoke benchmark—not an estimate of performance on
 real resumes. The labels and examples are hand-authored, and the benchmark does
 not evaluate generated-answer correctness, fairness, or latency. In particular,
 the low precision@5 shows that retrieving five snippets also returns irrelevant
-material on this benchmark. Do not present these results as real-world accuracy.
-Meaningful product-quality metrics require a held-out, representative,
+material on this benchmark. Meaningful product-quality metrics require a held-out, representative,
 authorized dataset with independently reviewed relevance labels; answer-quality
 evaluation also needs human-checked expected answers and a defined scoring
 protocol.
