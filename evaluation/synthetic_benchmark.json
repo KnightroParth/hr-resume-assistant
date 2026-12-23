@@ -1,0 +1,108 @@
+{
+  "name": "Synthetic resume retrieval benchmark",
+  "description": "Fictional resume snippets and manually labeled retrieval queries. Not representative of real candidates or production traffic.",
+  "corpus": [
+    {
+      "id": "data_analyst",
+      "text": "Data analyst with experience using Python, SQL, and Tableau to analyze product and sales data. Built recurring dashboards, cleaned source data, and presented trends to business teams."
+    },
+    {
+      "id": "bi_analyst",
+      "text": "Business intelligence analyst experienced with Power BI, Excel, SQL Server, and KPI reporting. Maintained executive dashboards and automated monthly reporting workflows."
+    },
+    {
+      "id": "ml_engineer",
+      "text": "Machine learning engineer using Python, PyTorch, Hugging Face Transformers, and CUDA. Fine-tuned NLP models, evaluated experiments, and deployed inference services."
+    },
+    {
+      "id": "backend_engineer",
+      "text": "Backend engineer building Java and Spring REST APIs backed by PostgreSQL. Worked on microservices, Kubernetes deployments, and automated integration tests."
+    },
+    {
+      "id": "platform_engineer",
+      "text": "Platform engineer operating AWS infrastructure with Terraform, Docker, Kubernetes, and CI/CD pipelines. Improved deployment automation and cloud service observability."
+    },
+    {
+      "id": "frontend_engineer",
+      "text": "Frontend engineer building React and TypeScript interfaces. Worked on WCAG accessibility, keyboard navigation, Jest tests, and accessibility audits."
+    },
+    {
+      "id": "qa_engineer",
+      "text": "QA automation engineer writing browser tests with Playwright, Selenium, and Python. Built regression suites, integrated test runs into CI, and reported release defects."
+    },
+    {
+      "id": "security_analyst",
+      "text": "Application security analyst conducting OWASP reviews, threat modeling, and Burp Suite testing. Documented risks and worked with engineering teams on remediation."
+    },
+    {
+      "id": "product_manager",
+      "text": "Product manager responsible for product roadmaps, backlog prioritization, Agile planning, and stakeholder communication. Coordinated releases across design and engineering teams."
+    },
+    {
+      "id": "data_engineer",
+      "text": "Data engineer building ETL pipelines with Python, SQL, Apache Spark, Airflow, dbt, and Snowflake. Maintained data models and scheduled warehouse transformations."
+    }
+  ],
+  "queries": [
+    {
+      "query": "Data analyst with Python, SQL and Tableau dashboards",
+      "relevant_ids": ["data_analyst"]
+    },
+    {
+      "query": "Analyze sales trends and build Tableau reporting",
+      "relevant_ids": ["data_analyst"]
+    },
+    {
+      "query": "Business intelligence reports using Power BI and Excel",
+      "relevant_ids": ["bi_analyst"]
+    },
+    {
+      "query": "Fine tune NLP models with PyTorch and Hugging Face Transformers",
+      "relevant_ids": ["ml_engineer"]
+    },
+    {
+      "query": "Machine learning inference using CUDA and PyTorch",
+      "relevant_ids": ["ml_engineer"]
+    },
+    {
+      "query": "Java Spring REST API development backed by PostgreSQL",
+      "relevant_ids": ["backend_engineer"]
+    },
+    {
+      "query": "Backend microservices and Kubernetes integration testing",
+      "relevant_ids": ["backend_engineer"]
+    },
+    {
+      "query": "AWS cloud infrastructure automation using Terraform and CI CD",
+      "relevant_ids": ["platform_engineer"]
+    },
+    {
+      "query": "Docker Kubernetes deployments and cloud observability",
+      "relevant_ids": ["platform_engineer", "backend_engineer"]
+    },
+    {
+      "query": "React TypeScript frontend with WCAG accessibility",
+      "relevant_ids": ["frontend_engineer"]
+    },
+    {
+      "query": "Keyboard navigation and accessibility audits in Jest",
+      "relevant_ids": ["frontend_engineer"]
+    },
+    {
+      "query": "Browser test automation using Playwright and Selenium",
+      "relevant_ids": ["qa_engineer"]
+    },
+    {
+      "query": "OWASP application security threat modeling with Burp Suite",
+      "relevant_ids": ["security_analyst"]
+    },
+    {
+      "query": "Product roadmap backlog prioritization and Agile stakeholders",
+      "relevant_ids": ["product_manager"]
+    },
+    {
+      "query": "ETL data pipelines using Spark Airflow dbt and Snowflake",
+      "relevant_ids": ["data_engineer"]
+    }
+  ]
+}
